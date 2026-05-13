@@ -1,0 +1,12 @@
+#include <iostream.h>
+
+class abc
+{
+public:
+int add(int,int);
+};
+
+int abc::add(int a, int b)
+{
+  return (a+b);
+}
